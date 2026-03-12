@@ -1,2 +1,2 @@
 # c-project
-student management system
+student gradinng system
